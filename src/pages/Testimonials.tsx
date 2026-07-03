@@ -4,13 +4,14 @@ import FloatingPaws from "../components/FloatingPaws";
 import Reveal from "../components/Reveal";
 import TestimonialCard from "../components/TestimonialCard";
 import { testimonials } from "../data/content";
+import { asset } from "../lib/asset";
 
 export default function Testimonials() {
   return (
     <div className="relative">
       <div className="absolute inset-0 -z-10 h-[1400px] overflow-hidden sm:h-[1300px]">
         <img
-          src="/images/dogs/puppy-golden-towel.jpg"
+          src={asset("images/dogs/puppy-golden-towel.jpg")}
           alt=""
           className="h-full w-full object-cover"
         />

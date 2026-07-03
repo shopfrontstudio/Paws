@@ -5,6 +5,7 @@ import Reveal from "../components/Reveal";
 import SectionHeading from "../components/SectionHeading";
 import CredentialBadge from "../components/CredentialBadge";
 import { credentials, values } from "../data/content";
+import { asset } from "../lib/asset";
 
 export default function About() {
   return (
@@ -42,7 +43,7 @@ export default function About() {
           <Reveal delay={0.15} direction="right">
             <div className="clay relative flex aspect-square items-center justify-center overflow-hidden p-4">
               <img
-                src="/images/dogs/about-cavalier-portrait.jpg"
+                src={asset("images/dogs/about-cavalier-portrait.jpg")}
                 alt="A Cavalier King Charles Spaniel"
                 className="h-full w-full rounded-[1.5rem] object-cover"
               />
@@ -69,7 +70,7 @@ export default function About() {
 
       <section className="relative overflow-hidden py-24">
         <img
-          src="/images/dogs/agility-collie-leap.jpg"
+          src={asset("images/dogs/agility-collie-leap.jpg")}
           alt=""
           className="absolute inset-0 h-full w-full object-cover"
         />

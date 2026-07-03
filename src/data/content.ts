@@ -1,3 +1,5 @@
+import { asset } from "../lib/asset";
+
 export const business = {
   name: "Paws B Present",
   tagline: "Calm, confident, reliable dogs — built on patience, skill, and understanding.",
@@ -13,7 +15,7 @@ export const services = [
   {
     slug: "private-training",
     icon: "paw",
-    image: "/images/dogs/agility-cattle-dog.jpg",
+    image: asset("images/dogs/agility-cattle-dog.jpg"),
     title: "Private Training Sessions",
     short: "One-on-one, in-home training built around your dog and your household.",
     description:
@@ -29,7 +31,7 @@ export const services = [
   {
     slug: "puppy-training",
     icon: "bone",
-    image: "/images/dogs/puppy-cavalier-armchair.jpg",
+    image: asset("images/dogs/puppy-cavalier-armchair.jpg"),
     title: "Puppy Training",
     short: "Guidance from the day your puppy comes home through to confident adulthood.",
     description:
@@ -45,7 +47,7 @@ export const services = [
   {
     slug: "behaviour-consultations",
     icon: "heart",
-    image: "/images/dogs/agility-collie-leap.jpg",
+    image: asset("images/dogs/agility-collie-leap.jpg"),
     title: "Behaviour Consultations",
     short: "Customised support for reactivity, anxiety, and other behavioural challenges.",
     description:

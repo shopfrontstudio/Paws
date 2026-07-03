@@ -16,6 +16,18 @@ npm install
 npm run dev
 ```
 
+The app is configured with a `/Paws/` base path for GitHub Pages, so the
+local dev server serves it at `http://localhost:<port>/Paws/` rather than
+the root.
+
+## Deployment
+
+Pushes to `main` build and deploy automatically to GitHub Pages via
+`.github/workflows/deploy.yml`. One-time setup: in the repo's **Settings →
+Pages**, set "Source" to **GitHub Actions**.
+
+Live at: https://shopfrontstudio.github.io/Paws/
+
 ## Content
 
 All business copy (services, testimonials, credentials, FAQs) lives in `src/data/content.ts` — edit there to update site content without touching components.

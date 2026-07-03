@@ -9,6 +9,7 @@ import ValueCard from "../components/ValueCard";
 import ProcessStep from "../components/ProcessStep";
 import TestimonialCard from "../components/TestimonialCard";
 import { services, values, process, testimonials, business } from "../data/content";
+import { asset } from "../lib/asset";
 
 export default function Home() {
   return (
@@ -17,7 +18,7 @@ export default function Home() {
       <section className="relative overflow-hidden pt-40 pb-28 sm:pt-48 sm:pb-36">
         <div className="absolute inset-0">
           <img
-            src="/images/dogs/hero-cavalier-beach.jpg"
+            src={asset("images/dogs/hero-cavalier-beach.jpg")}
             alt=""
             className="h-full w-full object-cover"
           />
@@ -153,7 +154,7 @@ export default function Home() {
         <Reveal>
           <div className="relative overflow-hidden rounded-[2rem]">
             <img
-              src="/images/dogs/puppy-sleepy.jpg"
+              src={asset("images/dogs/puppy-sleepy.jpg")}
               alt=""
               className="absolute inset-0 h-full w-full object-cover"
             />

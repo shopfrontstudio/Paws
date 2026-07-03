@@ -3,6 +3,7 @@ import FloatingPaws from "../components/FloatingPaws";
 import Reveal from "../components/Reveal";
 import ContactForm from "../components/ContactForm";
 import { business } from "../data/content";
+import { asset } from "../lib/asset";
 
 const infoItems = [
   { icon: FaMapMarkerAlt, label: "Location", value: business.location },
@@ -17,7 +18,7 @@ export default function Contact() {
       <section className="relative overflow-hidden pt-40 pb-16 sm:pt-48">
         <div className="absolute inset-0">
           <img
-            src="/images/dogs/puppy-cavalier-armchair.jpg"
+            src={asset("images/dogs/puppy-cavalier-armchair.jpg")}
             alt=""
             className="h-full w-full object-cover"
           />
