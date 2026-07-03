@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "paws-dev",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": ["-c", "export PATH=\"$HOME/.local/nodejs/bin:$PATH\" && npm run dev -- --port \"$PORT\" --strictPort"],
+      "port": 5173,
+      "autoPort": true
+    }
+  ]
+}

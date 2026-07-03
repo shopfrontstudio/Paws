@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fredoka", "system-ui", sans-serif;
+  --font-body: "Nunito", "system-ui", sans-serif;
+
+  --color-cream-50: #fffaf3;
+  --color-cream-100: #fbf2e3;
+  --color-cream-200: #f3e6d1;
+  --color-cream-300: #ead5b8;
+
+  --color-clay-100: #fbe3d2;
+  --color-clay-200: #f5c6a3;
+  --color-clay-300: #eda474;
+  --color-clay-400: #e2854f;
+  --color-clay-500: #d9713a;
+  --color-clay-600: #bd5a2b;
+  --color-clay-700: #964624;
+  --color-clay-800: #6f3520;
+
+  --color-sage-100: #e6ede2;
+  --color-sage-200: #cdddc4;
+  --color-sage-300: #aac89b;
+  --color-sage-400: #86ac74;
+  --color-sage-500: #6b9257;
+  --color-sage-600: #547443;
+
+  --color-ink-500: #5c4a3d;
+  --color-ink-600: #4a3a2f;
+  --color-ink-700: #3a2d24;
+  --color-ink-800: #2a2019;
+
+  --shadow-clay-raised: 8px 8px 20px rgba(120, 78, 45, 0.18), -8px -8px 20px rgba(255, 255, 255, 0.75), inset 1px 1px 2px rgba(255, 255, 255, 0.4);
+  --shadow-clay-raised-lg: 14px 14px 32px rgba(120, 78, 45, 0.2), -12px -12px 28px rgba(255, 255, 255, 0.8), inset 1px 1px 2px rgba(255, 255, 255, 0.4);
+  --shadow-clay-pressed: inset 6px 6px 14px rgba(120, 78, 45, 0.28), inset -6px -6px 14px rgba(255, 255, 255, 0.5);
+  --shadow-clay-soft: 6px 6px 16px rgba(120, 78, 45, 0.12), -6px -6px 16px rgba(255, 255, 255, 0.7);
+
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-float-slow: float 9s ease-in-out infinite;
+  --animate-wag: wag 2.4s ease-in-out infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-16px) rotate(3deg); }
+  }
+  @keyframes wag {
+    0%, 100% { transform: rotate(-6deg); }
+    50% { transform: rotate(6deg); }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--color-ink-700);
+  background: var(--color-cream-100);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  color: var(--color-ink-800);
+}
+
+::selection {
+  background: var(--color-clay-300);
+  color: var(--color-ink-800);
+}
+
+/* Claymorphism primitives */
+.clay {
+  background: linear-gradient(150deg, var(--color-cream-50), var(--color-cream-200));
+  box-shadow: var(--shadow-clay-raised);
+  border-radius: 1.75rem;
+}
+
+.clay-pressed {
+  box-shadow: var(--shadow-clay-pressed) !important;
+}
+
+.clay-inset {
+  background: linear-gradient(150deg, var(--color-cream-200), var(--color-cream-50));
+  box-shadow: var(--shadow-clay-pressed);
+  border-radius: 1.5rem;
+}
+
+.clay-clay {
+  background: linear-gradient(150deg, var(--color-clay-300), var(--color-clay-500));
+  box-shadow: 8px 8px 20px rgba(120, 78, 45, 0.28), -6px -6px 18px rgba(255, 219, 189, 0.5), inset 1px 1px 3px rgba(255, 255, 255, 0.5);
+}
+
+.clay-sage {
+  background: linear-gradient(150deg, var(--color-sage-300), var(--color-sage-500));
+  box-shadow: 8px 8px 20px rgba(84, 116, 67, 0.28), -6px -6px 18px rgba(224, 240, 213, 0.5), inset 1px 1px 3px rgba(255, 255, 255, 0.4);
+}
+
+.text-outline-clay {
+  -webkit-text-stroke: 1.5px var(--color-clay-500);
+}
+
+/* Glassmorphism primitives — used over photo backgrounds */
+.glass {
+  background: rgba(255, 250, 243, 0.55);
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 8px 32px rgba(94, 61, 34, 0.15), inset 0 1px 1px rgba(255, 255, 255, 0.5);
+  border-radius: 1.75rem;
+}
+
+.glass-dark {
+  background: rgba(42, 32, 25, 0.42);
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25), inset 0 1px 1px rgba(255, 255, 255, 0.12);
+  border-radius: 1.75rem;
+}
+
+.glass-subtle {
+  background: rgba(255, 250, 243, 0.7);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 1.5rem;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
